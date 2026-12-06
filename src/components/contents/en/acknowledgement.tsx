@@ -21,6 +21,24 @@ export default function Acknowledgement() {
           <hr className="border-line-200" />
 
           <p className="leading-relaxed">
+            Monster, weapon, armor and other game data in MH-API is sourced
+            from{" "}
+            <a
+              href="https://github.com/LartTyler/mhdb-wilds-data"
+              className="text-brand-ink hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              mhdb-wilds-data
+            </a>{" "}
+            by LartTyler, licensed under the GNU General Public License v3.0.
+            We are grateful to the author and contributors for publishing this
+            data.
+          </p>
+
+          <hr className="border-line-200" />
+
+          <p className="leading-relaxed">
             This project uses
             <strong className="text-sky"> Monster Hunter Series™ </strong>
             which is a trademark and registered trademark of Capcom Co., Ltd.
