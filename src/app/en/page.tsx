@@ -6,7 +6,7 @@ import Acknowledgement from "@/components/contents/en/acknowledgement";
 
 const Home = () => {
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="flex flex-col">
       <Hero />
       <Description />
       <Test />

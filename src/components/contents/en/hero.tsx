@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export const Hero = () => {
   return (
-    <section className="bg-gray-800 text-white py-16 text-center">
+    <section className="bg-alt border border-line-200 rounded-card shadow-ds py-12 text-center">
       <div className="container mx-auto px-4">
         <Image
           src="/logo.webp?height=100&width=240"

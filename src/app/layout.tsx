@@ -1,21 +1,9 @@
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { Header } from "@/components/layout/header";
-import { Footer } from "@/components/layout/footer";
+import { DocShell } from "@/components/layout/doc-shell";
 import { APP_URL } from "@/lib/constant";
 import type { Metadata } from "next";
 import GoogleAnalytics from "@/components/googleanalytics";
 import GoogleAdsense from "@/components/googleAdsense";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   title: "Monster Hunter API",
@@ -87,19 +75,21 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
 };
 
+// 初回描画前に保存済みテーマを反映してちらつきを防ぐ（未設定なら OS 設定に従う）
+const themeInit = `try{var t=localStorage.getItem("mh-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        <Header />
-        {children}
-        <Footer />
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInit }} />
+      </head>
+      <body className="antialiased">
+        <DocShell>{children}</DocShell>
       </body>
       <GoogleAnalytics />
       <GoogleAdsense />
