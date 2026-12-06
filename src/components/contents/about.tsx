@@ -2,16 +2,16 @@ import Link from "next/link";
 
 const About = () => {
   return (
-    <main className="flex-grow flex justify-center bg-gray-50 py-12">
+    <div className="flex justify-center">
       <div className="container max-w-5xl mx-auto px-4">
-        <h1 className="text-5xl font-bold mb-12 text-center text-gray-800 border-b-4 border-red-600 pb-4 max-w-2xl mx-auto">
+        <h1 className="text-3xl font-bold mb-12 text-center text-ink border-b-4 border-brand pb-4 max-w-2xl mx-auto">
           Monster Hunter API について
         </h1>
 
         {/* プロジェクト紹介セクション */}
-        <section className="mb-12 bg-white rounded-lg shadow-lg p-8 border border-gray-100 transform transition-all hover:shadow-xl">
+        <section className="mb-12 bg-sheet rounded-card shadow-ds p-8 border border-line-200 transform transition-all hover:shadow-ds">
           <div className="flex items-center mb-6">
-            <div className="bg-red-600 p-3 rounded-full mr-4">
+            <div className="bg-brand p-3 rounded-full mr-4">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
@@ -22,26 +22,26 @@ const About = () => {
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="text-white"
+                className="text-brand-fg"
               >
                 <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
                 <path d="M2 17l10 5 10-5"></path>
                 <path d="M2 12l10 5 10-5"></path>
               </svg>
             </div>
-            <h2 className="text-2xl font-semibold text-gray-800">
+            <h2 className="text-2xl font-semibold text-ink">
               プロジェクトについて
             </h2>
           </div>
 
-          <div className="pl-2 border-l-4 border-red-600">
-            <p className="mb-4 leading-relaxed text-gray-700">
-              <strong className="text-red-600">Monster Hunter API</strong>{" "}
+          <div className="pl-2 border-l-4 border-brand">
+            <p className="mb-4 leading-relaxed text-ink-2">
+              <strong className="text-brand-ink">Monster Hunter API</strong>{" "}
               は、開発者が簡単にモンスターハンターのデータにアクセスできるように設計されたRESTful
               APIです。
               このAPIは、ゲーム、モンスター、武器、防具、スキルなどに関する包括的な情報を提供します。
             </p>
-            <p className="mb-2 leading-relaxed text-gray-700">
+            <p className="mb-2 leading-relaxed text-ink-2">
               すべてのデータは<strong>完全に無料</strong>
               でオープンに利用可能で、認証も必要ありません。
               このプロジェクトは、コミュニティによって維持されている
@@ -52,9 +52,9 @@ const About = () => {
 
         {/* API説明セクション */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
-          <section className="bg-white rounded-lg shadow-md p-8 border border-gray-100 h-full">
+          <section className="bg-sheet rounded-card shadow-ds p-8 border border-line-200 h-full">
             <div className="flex items-center mb-6">
-              <div className="bg-blue-500 p-3 rounded-full mr-4">
+              <div className="bg-brand text-brand-fg p-3 rounded-full mr-4">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="24"
@@ -65,32 +65,32 @@ const About = () => {
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  className="text-white"
+                  className="text-brand-fg"
                 >
                   <path d="M20 14.66V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5.34"></path>
                   <polygon points="18 2 22 6 12 16 8 16 8 12 18 2"></polygon>
                 </svg>
               </div>
-              <h2 className="text-2xl font-semibold text-gray-800">
+              <h2 className="text-2xl font-semibold text-ink">
                 APIとは？
               </h2>
             </div>
-            <p className="leading-relaxed text-gray-700">
+            <p className="leading-relaxed text-ink-2">
               <strong>
                 API（アプリケーション・プログラミング・インターフェース）
               </strong>
               とは、開発者が一連のインターフェースを通じてアプリケーションとやり取りできるようにする仕組みです。この場合、アプリケーションはモンスターハンター関連データのデータベースであり、インターフェースはURLリンクです。
             </p>
-            <p className="mt-4 leading-relaxed text-gray-700">
+            <p className="mt-4 leading-relaxed text-ink-2">
               <strong>RESTful API</strong>{" "}
               は、HTTP動詞、エラー、ハイパーリンクに基づく一連の規則に準拠した
               API です。
             </p>
           </section>
 
-          <section className="bg-white rounded-lg shadow-md p-8 border border-gray-100 h-full">
+          <section className="bg-sheet rounded-card shadow-ds p-8 border border-line-200 h-full">
             <div className="flex items-center mb-6">
-              <div className="bg-green-500 p-3 rounded-full mr-4">
+              <div className="bg-teal p-3 rounded-full mr-4">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="24"
@@ -101,22 +101,22 @@ const About = () => {
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  className="text-white"
+                  className="text-brand-fg"
                 >
                   <circle cx="12" cy="12" r="10"></circle>
                   <line x1="12" y1="8" x2="12" y2="12"></line>
                   <line x1="12" y1="16" x2="12.01" y2="16"></line>
                 </svg>
               </div>
-              <h2 className="text-2xl font-semibold text-gray-800">
+              <h2 className="text-2xl font-semibold text-ink">
                 なぜ必要なの？
               </h2>
             </div>
-            <p className="leading-relaxed text-gray-700">
+            <p className="leading-relaxed text-ink-2">
               モンスターハンターに関するウェブサイトは多数存在しますが、それぞれが独自のデータを管理しています。私たちの目標は、
               <strong>単一の信頼できるデータソース</strong>を提供することです。
             </p>
-            <p className="mt-4 leading-relaxed text-gray-700">
+            <p className="mt-4 leading-relaxed text-ink-2">
               新作や大型アップデートがリリースされた際、各サイトが同じ情報を更新する必要がありますが、Monster
               Hunter
               APIを利用することで、すべてのサイトが同時に最新データにアクセスできるようになります。
@@ -126,9 +126,9 @@ const About = () => {
 
         {/* 情報量と貢献セクション */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
-          <section className="bg-white rounded-lg shadow-md p-8 border border-gray-100 h-full">
+          <section className="bg-sheet rounded-card shadow-ds p-8 border border-line-200 h-full">
             <div className="flex items-center mb-6">
-              <div className="bg-purple-500 p-3 rounded-full mr-4">
+              <div className="bg-lav p-3 rounded-full mr-4">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="24"
@@ -139,21 +139,21 @@ const About = () => {
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  className="text-white"
+                  className="text-brand-fg"
                 >
                   <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
                   <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
                   <line x1="12" y1="22.08" x2="12" y2="12"></line>
                 </svg>
               </div>
-              <h2 className="text-2xl font-semibold text-gray-800">
+              <h2 className="text-2xl font-semibold text-ink">
                 収録データ
               </h2>
             </div>
-            <p className="mb-4 leading-relaxed text-gray-700">
+            <p className="mb-4 leading-relaxed text-ink-2">
               このAPIでは以下のような豊富なデータを提供しています：
             </p>
-            <ul className="list-disc pl-5 space-y-2 text-gray-700">
+            <ul className="list-disc pl-5 space-y-2 text-ink-2">
               <li>モンスター情報（弱点、報酬など）</li>
               <li>武器データ（種類別、レア度別など）</li>
               <li>防具セットと個別防具</li>
@@ -162,9 +162,9 @@ const About = () => {
               <li>クエスト情報</li>
               <li>ロケーションとマップデータ</li>
             </ul>
-            <p className="mt-4 text-gray-700">
+            <p className="mt-4 text-ink-2">
               すべてのデータ種類を確認するには、
-              <Link href="/document" className="text-red-600 hover:underline">
+              <Link href="/document" className="text-brand-ink hover:underline">
                 ドキュメント
               </Link>
               をご覧ください。
@@ -173,16 +173,16 @@ const About = () => {
               また、データの収集については、モンハン20th記念サイトから作成しました。
               <Link
                 href="https://www.monsterhunter.com/20th/ja-jp/"
-                className="text-red-600 hover:underline"
+                className="text-brand-ink hover:underline"
               >
                 こちら
               </Link>
             </p>
           </section>
 
-          <section className="bg-white rounded-lg shadow-md p-8 border border-gray-100 h-full">
+          <section className="bg-sheet rounded-card shadow-ds p-8 border border-line-200 h-full">
             <div className="flex items-center mb-6">
-              <div className="bg-yellow-500 p-3 rounded-full mr-4">
+              <div className="bg-brand-light p-3 rounded-full mr-4">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="24"
@@ -193,26 +193,26 @@ const About = () => {
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  className="text-white"
+                  className="text-brand-fg"
                 >
                   <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path>
                   <line x1="16" y1="8" x2="2" y2="22"></line>
                   <line x1="17.5" y1="15" x2="9" y2="15"></line>
                 </svg>
               </div>
-              <h2 className="text-2xl font-semibold text-gray-800">改善提案</h2>
+              <h2 className="text-2xl font-semibold text-ink">改善提案</h2>
             </div>
-            <p className="mb-4 leading-relaxed text-gray-700">
+            <p className="mb-4 leading-relaxed text-ink-2">
               APIに足りない情報や改善点がある場合は、ぜひご協力ください。
             </p>
-            <div className="bg-gray-50 p-4 rounded-lg mb-4">
-              <p className="text-gray-700">
+            <div className="bg-alt p-4 rounded-card mb-4">
+              <p className="text-ink-2">
                 <strong>新機能のアイデア？</strong>{" "}
                 GitHubリポジトリでIssueを作成してください。
               </p>
             </div>
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <p className="text-gray-700">
+            <div className="bg-alt p-4 rounded-card">
+              <p className="text-ink-2">
                 <strong>データの不備？</strong>{" "}
                 プルリクエストを送信してデータの修正にご協力ください。
               </p>
@@ -221,7 +221,7 @@ const About = () => {
         </div>
 
         {/* テクノロジースタック */}
-        <section className="mb-12 bg-white rounded-lg shadow-lg p-8 border border-gray-100">
+        <section className="mb-12 bg-sheet rounded-card shadow-ds p-8 border border-line-200">
           <div className="flex items-center mb-6">
             <div className="bg-indigo-600 p-3 rounded-full mr-4">
               <svg
@@ -234,37 +234,37 @@ const About = () => {
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="text-white"
+                className="text-brand-fg"
               >
                 <polyline points="16 18 22 12 16 6"></polyline>
                 <polyline points="8 6 2 12 8 18"></polyline>
               </svg>
             </div>
-            <h2 className="text-2xl font-semibold text-gray-800">
+            <h2 className="text-2xl font-semibold text-ink">
               テクノロジースタック
             </h2>
           </div>
           <div className="space-y-4 pl-2 border-l-4 border-indigo-600">
-            <p className="leading-relaxed text-gray-700">
+            <p className="leading-relaxed text-ink-2">
               Monster Hunter APIは以下のテクノロジーで構築されています：
             </p>
             <div className="grid grid-cols-1 md:grid-cols-1 gap-4 mt-4">
-              <div className="bg-gray-50 p-4 rounded-lg">
+              <div className="bg-alt p-4 rounded-card">
                 <h3 className="font-semibold text-indigo-600 mb-2">
                   バックエンド
                 </h3>
-                <ul className="list-disc pl-5 space-y-1 text-gray-700">
+                <ul className="list-disc pl-5 space-y-1 text-ink-2">
                   <li>Go</li>
                   <li>Gin</li>
                   <li>MySQL</li>
                 </ul>
               </div>
             </div>
-            <div className="bg-gray-50 p-4 rounded-lg mt-4">
+            <div className="bg-alt p-4 rounded-card mt-4">
               <h3 className="font-semibold text-indigo-600 mb-2">
                 インフラストラクチャ
               </h3>
-              <ul className="list-disc pl-5 space-y-1 text-gray-700">
+              <ul className="list-disc pl-5 space-y-1 text-ink-2">
                 <li>Cloud Run</li>
                 <li>TiDB Serverless</li>
               </ul>
@@ -273,9 +273,9 @@ const About = () => {
         </section>
 
         {/* フェアユース方針 */}
-        <section className="mb-12 bg-white rounded-lg shadow-lg p-8 border border-gray-100">
+        <section className="mb-12 bg-sheet rounded-card shadow-ds p-8 border border-line-200">
           <div className="flex items-center mb-6">
-            <div className="bg-red-600 p-3 rounded-full mr-4">
+            <div className="bg-brand p-3 rounded-full mr-4">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
@@ -286,7 +286,7 @@ const About = () => {
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="text-white"
+                className="text-brand-fg"
               >
                 <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
                 <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
@@ -295,27 +295,27 @@ const About = () => {
                 <line x1="14" y1="1" x2="14" y2="4"></line>
               </svg>
             </div>
-            <h2 className="text-2xl font-semibold text-gray-800">
+            <h2 className="text-2xl font-semibold text-ink">
               フェアユース方針
             </h2>
           </div>
-          <div className="pl-2 border-l-4 border-red-600">
-            <p className="mb-6 leading-relaxed text-gray-700">
+          <div className="pl-2 border-l-4 border-brand">
+            <p className="mb-6 leading-relaxed text-ink-2">
               Monster Hunter APIは<strong>無料</strong>
               で使用できますが、サービスを維持するために以下のガイドラインに従ってください：
             </p>
-            <div className="bg-gray-50 p-6 rounded-lg shadow-inner">
-              <ul className="list-disc pl-5 space-y-4 text-gray-700">
+            <div className="bg-alt p-6 rounded-card shadow-inner">
+              <ul className="list-disc pl-5 space-y-4 text-ink-2">
                 <li className="leading-relaxed">
-                  <strong className="text-red-600">リクエスト制限：</strong>{" "}
+                  <strong className="text-brand-ink">リクエスト制限：</strong>{" "}
                   短時間で大量のリクエストを送信しないでください
                 </li>
                 <li className="leading-relaxed">
-                  <strong className="text-red-600">キャッシング：</strong>{" "}
+                  <strong className="text-brand-ink">キャッシング：</strong>{" "}
                   アプリケーションでデータをキャッシュして、同じデータに対する重複リクエストを減らしてください
                 </li>
                 <li className="leading-relaxed">
-                  <strong className="text-red-600">自己ホスト：</strong>{" "}
+                  <strong className="text-brand-ink">自己ホスト：</strong>{" "}
                   高頻度で利用する場合は、データをダウンロードして自分のアプリケーションでホストすることを検討してください
                 </li>
               </ul>
@@ -324,9 +324,9 @@ const About = () => {
         </section>
 
         {/* 貢献セクション */}
-        <section className="mb-8 bg-white rounded-lg shadow-lg p-8 border border-gray-100 hover:border-red-600 transition-colors">
+        <section className="mb-8 bg-sheet rounded-card shadow-ds p-8 border border-line-200 hover:border-brand transition-colors">
           <div className="flex items-center mb-6">
-            <div className="bg-red-600 p-3 rounded-full mr-4">
+            <div className="bg-brand p-3 rounded-full mr-4">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
@@ -337,7 +337,7 @@ const About = () => {
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="text-white"
+                className="text-brand-fg"
               >
                 <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
                 <circle cx="8.5" cy="7" r="4"></circle>
@@ -345,17 +345,17 @@ const About = () => {
                 <line x1="23" y1="11" x2="17" y2="11"></line>
               </svg>
             </div>
-            <h2 className="text-2xl font-semibold text-gray-800">貢献する</h2>
+            <h2 className="text-2xl font-semibold text-ink">貢献する</h2>
           </div>
-          <div className="pl-2 border-l-4 border-red-600">
-            <p className="mb-6 leading-relaxed text-gray-700">
+          <div className="pl-2 border-l-4 border-brand">
+            <p className="mb-6 leading-relaxed text-ink-2">
               Monster Hunter
               APIはオープンソースプロジェクトであり、コミュニティからの貢献を歓迎しています。
               以下の方法で参加できます：
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-              <div className="bg-gray-50 p-4 rounded-lg text-center">
-                <div className="bg-red-100 p-3 rounded-full inline-flex mb-3">
+              <div className="bg-alt p-4 rounded-card text-center">
+                <div className="bg-brand-soft p-3 rounded-full inline-flex mb-3">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="24"
@@ -366,7 +366,7 @@ const About = () => {
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="text-red-600"
+                    className="text-brand-ink"
                   >
                     <circle cx="12" cy="12" r="10"></circle>
                     <line x1="12" y1="8" x2="12" y2="12"></line>
@@ -374,12 +374,12 @@ const About = () => {
                   </svg>
                 </div>
                 <h3 className="font-semibold mb-2">バグ報告</h3>
-                <p className="text-sm text-gray-700">
+                <p className="text-sm text-ink-2">
                   GitHubリポジトリでイシューを作成する
                 </p>
               </div>
-              <div className="bg-gray-50 p-4 rounded-lg text-center">
-                <div className="bg-red-100 p-3 rounded-full inline-flex mb-3">
+              <div className="bg-alt p-4 rounded-card text-center">
+                <div className="bg-brand-soft p-3 rounded-full inline-flex mb-3">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="24"
@@ -390,19 +390,19 @@ const About = () => {
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="text-red-600"
+                    className="text-brand-ink"
                   >
                     <polygon points="14 2 18 6 7 17 3 17 3 13 14 2"></polygon>
                     <line x1="3" y1="22" x2="21" y2="22"></line>
                   </svg>
                 </div>
                 <h3 className="font-semibold mb-2">コード貢献</h3>
-                <p className="text-sm text-gray-700">
+                <p className="text-sm text-ink-2">
                   プルリクエストを送信する
                 </p>
               </div>
-              <div className="bg-gray-50 p-4 rounded-lg text-center">
-                <div className="bg-red-100 p-3 rounded-full inline-flex mb-3">
+              <div className="bg-alt p-4 rounded-card text-center">
+                <div className="bg-brand-soft p-3 rounded-full inline-flex mb-3">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="24"
@@ -413,19 +413,19 @@ const About = () => {
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="text-red-600"
+                    className="text-brand-ink"
                   >
                     <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
                   </svg>
                 </div>
                 <h3 className="font-semibold mb-2">フィードバック</h3>
-                <p className="text-sm text-gray-700">改善アイデアを共有する</p>
+                <p className="text-sm text-ink-2">改善アイデアを共有する</p>
               </div>
             </div>
             <div className="mt-8 text-center">
               <Link
                 href="https://github.com/o-ga09/MH-API"
-                className="bg-red-600 text-white px-8 py-4 rounded-md font-medium hover:bg-red-700 transition-colors shadow-lg inline-flex items-center space-x-2 text-lg"
+                className="bg-brand text-brand-fg px-8 py-4 rounded-xl font-medium hover:bg-brand-dark transition-colors shadow-ds inline-flex items-center space-x-2 text-lg"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -443,7 +443,7 @@ const About = () => {
           </div>
         </section>
       </div>
-    </main>
+    </div>
   );
 };
 

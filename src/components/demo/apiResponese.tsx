@@ -64,13 +64,13 @@ export default function ApiResponse({
   };
 
   return (
-    <div className="bg-gray-900 text-green-400 p-4 rounded-md font-mono text-sm overflow-x-auto">
+    <div className="bg-code text-code-ink border border-line-200 p-4 rounded-xl font-mono text-sm overflow-x-auto">
       {isLoading ? (
         <div className="flex justify-center">
           <p>ロード中...</p>
         </div>
       ) : error ? (
-        <div className="text-red-400">
+        <div className="text-brand-ink">
           <p>エラー: {error}</p>
         </div>
       ) : (

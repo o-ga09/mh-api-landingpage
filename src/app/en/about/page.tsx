@@ -3,7 +3,7 @@ import About from "@/components/contents/en/about";
 
 export default function AboutPage() {
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="flex flex-col">
       <About />
     </div>
   );

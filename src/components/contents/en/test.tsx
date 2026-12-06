@@ -151,7 +151,7 @@ export const Test = () => {
   };
 
   return (
-    <section className="py-16 bg-white">
+    <section className="py-10">
       <div className="container mx-auto px-4 max-w-3xl">
         <h2 className="text-3xl font-bold text-center mb-8">Try it now!</h2>
 
@@ -178,14 +178,14 @@ export const Test = () => {
               onClick={copyToClipboard}
             >
               {copied ? (
-                <CheckIcon className="h-4 w-4 text-green-500" />
+                <CheckIcon className="h-4 w-4 text-teal" />
               ) : (
                 <CopyIcon className="h-4 w-4" />
               )}
             </Button>
             <Button
               type="submit"
-              className="ml-2 bg-blue-500 hover:bg-blue-600"
+              className="ml-2 bg-brand text-brand-fg hover:bg-brand-dark"
               disabled={isLoading}
             >
               {isLoading ? "Sending..." : "Send"}
@@ -194,13 +194,13 @@ export const Test = () => {
 
           {/* Query parameter display */}
           {queryParams.length > 0 && (
-            <div className="mb-4 p-3 bg-gray-50 rounded-md">
+            <div className="mb-4 p-3 bg-alt rounded-xl">
               <h3 className="text-sm font-medium mb-2">Query Parameters</h3>
               <div className="flex flex-wrap gap-2">
                 {queryParams.map((param, index) => (
                   <div
                     key={index}
-                    className="flex items-center bg-gray-100 rounded px-2 py-1 text-sm"
+                    className="flex items-center bg-line-100 rounded px-2 py-1 text-sm"
                   >
                     <span>
                       {param.name}={param.value}
@@ -208,7 +208,7 @@ export const Test = () => {
                     <button
                       type="button"
                       onClick={() => removeQueryParam(index)}
-                      className="ml-1 text-gray-500 hover:text-red-500"
+                      className="ml-1 text-ink-3 hover:text-brand-ink"
                     >
                       <X className="h-3 w-3" />
                     </button>
@@ -233,16 +233,16 @@ export const Test = () => {
             </Button>
 
             {showParamPanel && (
-              <div className="mt-2 p-3 border rounded-md">
+              <div className="mt-2 p-3 border rounded-xl">
                 <div className="mb-3">
-                  <p className="text-sm text-gray-600 mb-2">
+                  <p className="text-sm text-ink-3 mb-2">
                     Available parameters:
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {getCurrentEndpointParams().map((param, index) => (
                       <div
                         key={index}
-                        className="text-xs bg-blue-100 text-blue-800 rounded px-2 py-1 cursor-pointer hover:bg-blue-200"
+                        className="text-xs bg-sky-soft text-sky rounded px-2 py-1 cursor-pointer hover:bg-brand-soft-2"
                         onClick={() => setCurrentParam(param.name)}
                         title={param.description}
                       >
@@ -271,7 +271,7 @@ export const Test = () => {
                     type="button"
                     onClick={addQueryParam}
                     disabled={!currentParam || !currentValue}
-                    className="bg-green-500 hover:bg-green-600"
+                    className="bg-teal hover:bg-teal"
                   >
                     <Plus className="h-4 w-4" />
                   </Button>
@@ -288,7 +288,7 @@ export const Test = () => {
               href={getFullUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-blue-500 hover:underline ml-1"
+              className="text-sky hover:underline ml-1"
             >
               {getFullUrl()}
             </Link>
