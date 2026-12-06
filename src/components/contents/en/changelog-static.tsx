@@ -1,4 +1,4 @@
-export default function Changelog() {
+export default function ChangelogStatic() {
   return (
     <div className="flex justify-center">
       <div className="container max-w-4xl mx-auto px-4">
