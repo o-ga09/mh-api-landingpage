@@ -19,6 +19,21 @@ export default function Acknowledgement() {
           <hr className="border-line-200" />
 
           <p className="leading-relaxed">
+            MH-API のモンスター・武器・防具などのデータは、
+            <a
+              href="https://github.com/LartTyler/mhdb-wilds-data"
+              className="text-brand-ink hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              mhdb-wilds-data
+            </a>
+            （LartTyler 氏、GNU General Public License v3.0）を出典としています。データを公開してくださっている作者とコントリビューターの皆様に感謝いたします。
+          </p>
+
+          <hr className="border-line-200" />
+
+          <p className="leading-relaxed">
             このプロジェクトは、株式会社カプコンの商標および登録商標である
             <strong className="text-sky">
               モンスターハンターシリーズ ™
